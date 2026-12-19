@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Me conheça melhor</title>
+  <desc id="desc">Banner minimalista para acessar o portfólio de Fabio Junior.</desc>
+  <rect width="1200" height="300" rx="18" fill="#ffffff"/>
+  <rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#dedede" stroke-width="2"/>
+  <text x="76" y="82" font-family="Courier New, monospace" font-size="19" letter-spacing="4" fill="#777777">PORTFÓLIO • FABIO JUNIOR</text>
+  <text x="76" y="169" font-family="Courier New, monospace" font-size="58" font-weight="700" fill="#303846">Me conheça melhor<span fill="#c74646">.</span></text>
+  <text x="79" y="220" font-family="Courier New, monospace" font-size="22" fill="#666666">Conheça minha trajetória e meus projetos →</text>
+  <path d="M1020 105h90m-30-30 30 30-30 30" fill="none" stroke="#c74646" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1065" cy="105" r="73" fill="none" stroke="#eeeeee" stroke-width="2"/>
+</svg>
