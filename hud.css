@@ -1,0 +1,454 @@
+/* =================================
+CONFIGURAÇÕES GERAIS
+================================= */
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: #ffffff;
+color: #252525;
+font-family: "Courier New", monospace;
+line-height: 1.7;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+/* =================================
+CABEÇALHO
+================================= */
+
+.cabecalho {
+width: 100%;
+padding: 18px 25px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+font-family: Arial, sans-serif;
+font-size: 27px;
+font-weight: 800;
+letter-spacing: -2px;
+color: #172333;
+}
+
+.logo span {
+color: #a46b50;
+}
+
+.aviso-topo {
+display: flex;
+align-items: center;
+gap: 9px;
+font-size: 15px;
+font-weight: bold;
+color: #333333;
+margin-right: 36%;
+transition: color 0.3s;
+}
+
+.aviso-topo i {
+font-size: 22px;
+color: #252525;
+transition: color 0.3s;
+}
+
+.aviso-topo:hover,
+.aviso-topo:hover i {
+color: #a46b50;
+}
+
+/* =================================
+APRESENTAÇÃO PRINCIPAL
+================================= */
+
+.apresentacao {
+width: min(1100px, 90%);
+min-height: 750px;
+margin: 0 auto;
+padding: 90px 0 100px;
+display: grid;
+grid-template-columns: 300px 1fr;
+align-items: center;
+gap: 120px;
+}
+
+/* =================================
+PERFIL
+================================= */
+
+.perfil {
+text-align: center;
+}
+
+.perfil-foto {
+width: 300px;
+height: 380px;
+object-fit: cover;
+border-radius: 22px;
+box-shadow: 0 15px 25px rgba(0, 0, 0, 0.08);
+margin-bottom: 15px;
+}
+
+.perfil-introducao {
+font-size: 16px;
+font-weight: bold;
+color: #333333;
+}
+
+.perfil h1 {
+font-size: 29px;
+font-weight: 700;
+letter-spacing: 1px;
+color: #202020;
+white-space: nowrap;
+}
+
+.perfil-status {
+font-size: 15px;
+color: #555555;
+font-weight: bold;
+margin-top: 3px;
+}
+
+/* =================================
+CONTEÚDO DA APRESENTAÇÃO
+================================= */
+
+.apresentacao-conteudo {
+text-align: center;
+max-width: 580px;
+}
+
+.trajetoria,
+.objetivo {
+font-size: 17px;
+font-weight: 500;
+color: #303030;
+line-height: 2;
+margin-bottom: 35px;
+}
+
+.trajetoria span {
+color: #a46b50;
+font-weight: bold;
+}
+
+.objetivo {
+margin-bottom: 15px;
+}
+
+/* =================================
+PROJETO EM DESTAQUE
+================================= */
+
+.projeto-destaque {
+display: block;
+text-align: left;
+padding: 30px;
+margin: 20px auto;
+border: 1px solid #e5e5e5;
+border-radius: 15px;
+background: #fafafa;
+transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projeto-destaque:hover {
+transform: translateY(-5px);
+box-shadow: 0 12px 25px rgba(0, 0, 0, 0.07);
+}
+
+.projeto-etiqueta {
+font-size: 13px;
+font-weight: bold;
+color: #555555;
+letter-spacing: 2px;
+}
+
+.projeto-destaque h2 {
+font-size: 27px;
+font-weight: bold;
+color: #222222;
+margin: 12px 0;
+}
+
+.projeto-destaque p {
+font-size: 15px;
+font-weight: 500;
+color: #444444;
+}
+
+.projeto-link {
+display: inline-block;
+margin-top: 15px;
+font-size: 15px;
+font-weight: bold;
+color: #a46b50;
+}
+
+/* =================================
+REDES SOCIAIS
+================================= */
+
+.redes-sociais {
+font-size: 15px;
+font-weight: 500;
+color: #444444;
+margin-top: 15px;
+}
+
+.redes-sociais a {
+color: #a46b50;
+font-weight: bold;
+text-decoration: underline;
+text-underline-offset: 3px;
+}
+
+/* =================================
+SEÇÕES GERAIS
+================================= */
+
+.secao {
+max-width: 1050px;
+margin: 0 auto;
+padding: 100px 25px;
+border-top: 1px solid #e5e5e5;
+}
+
+.secao-etiqueta {
+font-size: 14px;
+font-weight: bold;
+color: #a46b50;
+letter-spacing: 2px;
+margin-bottom: 15px;
+}
+
+.secao h2 {
+font-size: 32px;
+font-weight: 700;
+color: #222222;
+margin-bottom: 30px;
+}
+
+.secao > p:not(.secao-etiqueta) {
+max-width: 700px;
+color: #444444;
+font-size: 16px;
+font-weight: 500;
+}
+
+/* =================================
+ESTUDOS E TECNOLOGIAS
+================================= */
+
+.estudos-lista {
+display: flex;
+flex-wrap: wrap;
+gap: 18px;
+margin-top: 35px;
+}
+
+.tecnologia {
+display: flex;
+align-items: center;
+gap: 12px;
+padding: 15px 20px;
+border: 1px solid #e5e5e5;
+border-radius: 8px;
+transition: 0.3s ease;
+}
+
+.tecnologia i {
+font-size: 30px;
+}
+
+.tecnologia span {
+font-size: 16px;
+font-weight: bold;
+color: #303030;
+}
+
+.tecnologia:hover {
+transform: translateY(-5px);
+border-color: #a46b50;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* =================================
+PROJETOS
+================================= */
+
+.projetos-lista {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 20px;
+}
+
+.projeto {
+padding: 30px;
+border: 1px solid #e5e5e5;
+border-radius: 12px;
+transition: 0.3s;
+}
+
+.projeto:hover {
+border-color: #a46b50;
+transform: translateY(-4px);
+}
+
+.projeto > span {
+color: #a46b50;
+font-size: 14px;
+font-weight: bold;
+letter-spacing: 2px;
+}
+
+.projeto h3 {
+font-size: 21px;
+font-weight: bold;
+color: #222222;
+margin: 15px 0;
+}
+
+.projeto p {
+font-size: 16px;
+font-weight: 500;
+color: #444444;
+margin-bottom: 20px;
+}
+
+.projeto a {
+font-size: 15px;
+font-weight: bold;
+color: #303030;
+text-decoration: underline;
+text-underline-offset: 4px;
+}
+
+/* =================================
+JORNADA E SOBRE
+================================= */
+
+.jornada > p:not(.secao-etiqueta),
+.sobre > p:not(.secao-etiqueta) {
+line-height: 2;
+}
+
+/* =================================
+CONTATO
+================================= */
+
+.contato-links {
+display: flex;
+gap: 30px;
+margin-top: 25px;
+flex-wrap: wrap;
+}
+
+.contato-links a {
+font-size: 16px;
+font-weight: bold;
+color: #a46b50;
+text-decoration: underline;
+text-underline-offset: 4px;
+}
+
+/* =================================
+RODAPÉ
+================================= */
+
+footer {
+padding: 25px;
+text-align: center;
+border-top: 1px solid #e5e5e5;
+color: #555555;
+font-size: 14px;
+font-weight: 500;
+}
+
+/* =================================
+RESPONSIVIDADE
+================================= */
+
+@media (max-width: 900px) {.aviso-topo {
+    margin-right: 0;
+}
+
+.apresentacao {
+    grid-template-columns: 260px 1fr;
+    gap: 50px;
+}
+
+.perfil-foto {
+    width: 260px;
+    height: 340px;
+}
+
+}
+
+@media (max-width: 650px) {
+
+.cabecalho {
+    padding: 18px;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.aviso-topo {
+    font-size: 13px;
+}
+
+.apresentacao {
+    display: flex;
+    flex-direction: column;
+    padding: 65px 0;
+    gap: 55px;
+}
+
+.perfil-foto {
+    width: 250px;
+    height: 320px;
+}
+
+.perfil h1 {
+    font-size: 25px;
+}
+
+.apresentacao-conteudo {
+    width: 100%;
+}
+
+.trajetoria,
+.objetivo {
+    font-size: 15px;
+}
+
+.secao {
+    padding: 70px 22px;
+}
+
+.secao h2 {
+    font-size: 27px;
+}
+
+.projetos-lista {
+    grid-template-columns: 1fr;
+}
+
+.contato-links {
+    gap: 20px;
+}
+
+}
