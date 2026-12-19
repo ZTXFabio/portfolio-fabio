@@ -28,7 +28,7 @@ Aplicação desenvolvida em Java para praticar lógica de programação e estrut
 
 ## Visualizar o portfólio
 
-Acesse o site: [ztxfabio.github.io](https://ztxfabio.github.io)
+Acesse o site: [ztxfabio.github.io](http://ztxfabio.github.io/portfolio-fabio/)
 
 O site é construído com HTML, CSS e JavaScript, sem frameworks.
 
