@@ -26,6 +26,10 @@ Aplicação desenvolvida em Java para praticar lógica de programação e estrut
 
 [Ver repositório](https://github.com/ZTXFabio/GerenciadorTarefas)
 
+## Me conheça melhor
+
+[![Me conheça melhor](assets/me-conheca-melhor.svg)](http://ztxfabio.github.io/portfolio-fabio/)
+
 ## Visualizar o portfólio
 
 Acesse o site: [ztxfabio.github.io](http://ztxfabio.github.io/portfolio-fabio/)
