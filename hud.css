@@ -380,6 +380,11 @@ SOBRE MIM
     margin: 0;
 }
 
+.sobre-texto strong {
+    font-weight: 900;
+    color: #252525;
+}
+
 /* =================================
 CONTATO
 ================================= */
