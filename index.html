@@ -205,7 +205,7 @@
                 em Python.
             </p>
 
-            <a href="https://github.com/ZTXFabio"
+            <a href="https://github.com/ZTXFabio/JogoDaCobrinha"
                target="_blank"
                rel="noopener noreferrer">
                 Ver no GitHub →
@@ -255,7 +255,6 @@
 </section>
 
 
-<!-- SOBRE MIM -->
 <section id="sobre" class="secao sobre">
 
     <p class="secao-etiqueta">04 / SOBRE MIM</p>
@@ -263,11 +262,13 @@
     <h2>Um pouco sobre mim</h2>
 
     <div class="sobre-conteudo">
+
         <img src="assets/foto-original.jpg"
              alt="Fabio Junior"
              class="sobre-foto">
 
         <div class="sobre-texto">
+
             <p>
                 Nasci em Campinas, São Paulo, e fui criado entre
                 Madre de Deus, na Bahia, e Belford Roxo, no Rio de Janeiro.
@@ -287,7 +288,9 @@
                 das telas. Quero descobrir como cada ideia ganha vida e
                 todo o trabalho envolvido na construção de algo.
             </p>
+
         </div>
+
     </div>
 
 </section>
@@ -326,11 +329,14 @@
 </main>
 
 <footer>
+<footer>
 
-<p>© 2026 Fabio Junior. Feito com dedicação.</p>
+<p>© <span id="ano-atual"></span> Fabio Junior. Feito com dedicação.</p>
 
 </footer>
-
+<script>
+    document.getElementById('ano-atual').textContent = new Date().getFullYear();
+</script>
 <script src="animacao.js"></script>
 
 </body>
