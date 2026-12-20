@@ -347,6 +347,33 @@ line-height: 2;
 }
 
 /* =================================
+SOBRE MIM
+================================= */
+
+.sobre-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.sobre-foto {
+    width: 230px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    flex-shrink: 0;
+}
+
+.sobre-conteudo p {
+    max-width: 600px;
+    color: #444444;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 2;
+}
+
+/* =================================
 CONTATO
 ================================= */
 
